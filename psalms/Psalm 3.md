@@ -1,0 +1,13 @@
+# Psalm 3: En morganlieth
+
+| Vers | Old Low Franconian | Nederlands (literal) | Nederlands (Statenvertaling) |
+|:---:|---|---|---|
+| **1** | En salm Davidis, tho he floh fore themo antsceine sinis sunis Absalom. | Een psalm van David, toen hij vlood voor het aanschijn van zijn zoon Absalom. | Een psalm van David, als hij vlood voor het aangezicht van zijn zoon Absalom. |
+| **2** | O HERRO, wuo sint mina fiunda gemanohfaldot! Manega stant up wither mi. | O Heer, hoe zijn mijn vijanden vermenigvuldigd! Menigen staan op tegen mij. | O HEERE! hoe zijn mijn tegenpartijders vermenigvuldigd; velen staan tegen mij op. |
+| **3** | Manega quethent fan minro selon: He ne havit heil bi Gode. Sela. | Menigen zeggen van mijn ziel: Hij heeft geen heil bij God. Sela. | Velen zeggen van mijn ziel: Hij heeft geen heil bij God. Sela. |
+| **4** | Ac thu, HERRO, bist en scild furi mi, min era, in thie min hovit up hevit. | Maar Gij, Heer, zijt een schild voor mij, mijn eer, en Die mijn hoofd opheft. | Doch Gij, HEERE! zijt een Schild voor mij, mijn eer, en Die mijn hoofd opheft. |
+| **5** | Mit minro stimmon riep ic te themo HERRIN, in he gehorda mi fan themo berge sinro heilicheide. Sela. | Met mijn stem riep ik tot de Heer, en Hij hoorde mij van de berg Zijner heiligheid. Sela. | Ik riep met mijn stem tot den HEERE, en Hij verhoorde mij van den berg Zijner heiligheid. Sela. |
+| **6** | Ic lag nither in sliep; ic erwachoda, wanda thie HERRO hielt mi. | Ik lag neer en sliep; ik ontwaakte, want de Heer hield mij. | Ik lag neder en sliep; ik ontwaakte, want de HEERE ondersteunde mij. |
+| **7** | Ne sal ic forhtan tein thusint thes folkis, thie al umbi wither mi stant. | Ik zal niet vrezen tienduizend des volks, die al om mij heen tegen mij staan. | Ik zal niet vrezen voor tienduizenden des volks, die zich rondom tegen mij zetten. |
+| **8** | Stant up, HERRO, behalt mi, min Got; wanda thu havis alla mina fiunda an that kinnebakon geslagan; thie tende ungenethero havis thu tebrokan. | Sta op, Heer, behoud mij, mijn God; want Gij hebt al mijn vijanden op de kinnebak geslagen; de tanden der goddelozen hebt Gij gebroken. | Sta op, HEERE, verlos mij, mijn God; want Gij hebt al mijn vijanden op het kinnebakken geslagen; de tanden der goddelozen hebt Gij verbroken. |
+| **9** | Thes HERRIN is that heil; thin segan is ovir thin folk. Sela. | Des Heren is het heil; Uw zegen is over Uw volk. Sela. | Het heil is des HEEREN; Uw zegen is over Uw volk. Sela. |
