@@ -1,5 +1,5 @@
 # Psalm 4: En avontlieth
-
+  
 | Vers | Old Low Franconian | Nederlands (literal) | Nederlands (Statenvertaling) |
 |:---:|---|---|---|
 | **1** | En salm Davidis, themo oviriston sangere, an Neginoth. | Een psalm van David, voor de opperste zanger, op Neginoth. | Een psalm van David, voor den opperzangmeester, op de Neginôth. |
